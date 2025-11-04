@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Media Showcase — 2 Audios & 2 Videos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="wrap title">
+      <h1>Media Showcase — 2 Audio + 2 Video</h1>
+      <div class="meta">
+        <div><strong>Name:</strong> Nizamuddin Yaqoubi</div>
+        <div><strong>Course:</strong> CSW‑38 Web Animation (Prof. Anthony Pacheco)</div>
+        <div><strong>Date:</strong> 11/03/2025</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+      <!-- AUDIO CARD -->
+      <section class="card" aria-labelledby="audioHeading">
+        <div class="card__head"><h2 id="audioHeading">Audio (2 files)</h2></div>
+        <div class="card__body">
+          <figure>
+            <audio controls preload="none">
+              <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+              Your browser does not support the audio element.
+            </audio>
+            <figcaption>Audio 1 — SoundHelix Sample (MP3)</figcaption>
+          </figure>
+
+          <figure>
+            <audio controls preload="none">
+              <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg" />
+              Your browser does not support the audio element.
+            </audio>
+            <figcaption>Audio 2 — SoundHelix Sample (MP3)</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- VIDEO CARD -->
+      <section class="card" aria-labelledby="videoHeading">
+        <div class="card__head"><h2 id="videoHeading">Video (2 files)</h2></div>
+        <div class="card__body">
+          <figure>
+            <iframe class="video-embed"
+                    src="https://www.youtube.com/embed/uof_zYxtnp0"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            <figcaption>Video 1 — YouTube (embedded) from the assignment link</figcaption>
+          </figure>
+
+          <figure>
+            <video controls preload="metadata" poster="https://upload.wikimedia.org/wikipedia/commons/7/70/Big.Buck.Bunny.-.Opening.Screen.png">
+              <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <figcaption>Video 2 — Big Buck Bunny (MP4 sample)</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+
+    <p class="hint">Tip: Replace titles, names, and any media sources as needed. Test the page after publishing to verify that all 4 media players work.</p>
+
+    <footer class="footer">
+      <span class="badge" aria-label="Responsive design badge">Responsive layout • Flex/Grid • Accessible labels</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
